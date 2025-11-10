@@ -1,0 +1,80 @@
+  /* Just an example — your real CSS goes here */
+  .lemonade {
+    background: linear-gradient(180deg, #fff7d6 0%, #fff1b8 100%);
+    color: #4b3f00;
+  }
+  .coffee {
+    background: linear-gradient(180deg, #2b1608 0%, #3b2416 100%);
+    color: #f6e7d6;
+  }
+  .icedtea {
+    background: linear-gradient(180deg, #fff3e0 0%, #ffe0b2 100%);
+    color: #3b2416;
+  }
+  .soda {
+    background: linear-gradient(180deg, #1b1b1f 0%, #2b2b2f 100%);
+    color: #f2f2f2;
+  }
+  .beer {
+    background: linear-gradient(180deg, #fff7e6 0%, #ffd98a 100%);
+    color: #5a3d00;
+  }
+
+  body {
+    height: 100vh;
+    margin: 0;
+    transition: background 0.5s ease, color 0.5s ease;
+  }
+  
+  .controls {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  button {
+    font-weight: 400;
+    font-size: 18px;
+    padding: 10px 15px;
+    margin:  10px;
+    border-radius: 50px;
+    border: none;
+  }
+
+  #text {
+    margin-left: 20px;
+    margin-top: 40px;
+    font-size: 24px;
+    font-family: 'Exo 2';
+    width: 400px;
+    height: 500px;
+  }
+
+    #text2 {
+    top: 10px;
+    bottom: 72px;
+    left: 900px;
+    position: absolute;
+    text-align: right;
+    margin-left: 20px;
+    margin-top: 40px;
+    font-size: 24px;
+    font-family: 'Exo 2';
+    width: 400px;
+    height: 500px;
+  }
+
+  #limg {
+    position: absolute;
+    left: 475px;
+    bottom: 0px;
+  }
+
+  #next {
+    cursor: pointer;
+  }
+
+  #next:hover {
+    background-color: gray;
+  }
